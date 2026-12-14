@@ -474,3 +474,54 @@ Readme file
 
         String s = "Java";
         boolean r = s instanceof String; // true
+
+### Jump Statements
+
+* Java provides three jump statements—break, continue, and return—to transfer control unconditionally to another part of a program
+
+1. break Statement
+* The break statement stops the execution of the nearest enclosing loop or switch statement and moves control to the line right after it.
+
+        for (int i = 0; i < 5; i++) {
+            if (i == 3) {
+                break; // Exits the loop when i is 3
+            }
+            System.out.println(i); // Prints: 0, 1, 2
+        }
+
+* Labeled break. Java does not support goto, so you can attach a label to an outer block or loop to exit multiple nested loops at once.
+
+        outer: for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                if (j == 1) break outer; // Exits both loops
+                System.out.println(i + " " + j); // Prints: 0 0
+            }
+        }
+
+2. continue Statement
+* The continue statement skips the remaining code in the current loop iteration and jumps directly to the next iteration's condition check.
+
+        for (int i = 0; i < 5; i++) {
+            if (i == 2) {
+                continue; // Skips printing 2
+            }
+            System.out.println(i); // Prints: 0, 1, 3, 4
+        }
+
+* (Note: Like break, you can also use a labeled continue to skip to the next iteration of an outer loop.)
+
+
+3. return Statement
+* The return statement exits the entire method immediately and sends control (and an optional value) back to the caller.
+
+        public static int add(int a, int b) {
+            return a + b; // Exits method and sends back the sum
+        }
+
+* (Note: goto is a reserved keyword in Java, though it is unused.)
+
+| **Statement** | **Primary Purpose** | **Where Used** |
+| ------------- | ------------------ | -------------- |
+| `break` | Terminates the loop or `switch` block immediately. | `for`, `while`, `do-while`, `switch` |
+| `continue` | Skips the current iteration and jumps to the next one. | `for`, `while`, `do-while` |
+| `return` | Exits the current method and optionally passes back a value. | Inside any method |
