@@ -9,19 +9,19 @@ Readme file
 
 # Java!
 
-### About Java:
+### ✨ About Java:
 
 - Java is a high-level
 - object-oriented programming language.
 
-### Short History:
+### ✨ Short History:
 
 1. Java was developed by James Gosling and his team at Sun Microsystems in 1991.
 2. Its first name was Oak. Later it was renamed Java (after Java coffee).
 3. First public release: 1995.
 4. In 2010, Oracle Corporation bought Sun Microsystems.
 
-### Where is Java used:
+### ✨ Where is Java used:
 
 - Mobile apps (Android)
 - Web applications and online banking (server side)
@@ -29,7 +29,7 @@ Readme file
 - Big business (enterprise) applications
 - Games, smart cards and small electronic devices
 
-### First Program in Java:
+### ✨ First Program in Java:
 
 *  First program in jave is simply to print 'Hello, Java!' like..
 
@@ -47,7 +47,7 @@ Readme file
         String[] args = It is command-line arguments.
         System.out.println = This is one function that provid print on output screen.
 
-### How Java Work:
+### ✨ How Java Work:
 ---
 ![Java Work](https://github.com/user-attachments/assets/0a6ebe0c-5838-4324-b7f8-a4b53d1ba136)
 
@@ -56,7 +56,7 @@ Readme file
 	Developer or programmer write source code[Java code] then compile with [javac] command this compiler compile code to Byte code.
 	Byte code is runnable any operating system with JVM [Window, Linux, Mac like OS] but it needs different JVM to use different operating system.
 
-### JVM [Java Virtual Machine]:
+### ✨ JVM [Java Virtual Machine]:
 
 1. It needs to be install on every machine required to run Java Program.
 2. While Java Program is Java Independent.
@@ -64,7 +64,7 @@ Readme file
 4. JVM consist of JIT (Just-In-Time).
 5.  Which is used to improve the performance by compiling the byte code to machine code.
 
-### Java Complier & Java Interpreter:
+### ✨ Java Complier & Java Interpreter:
 
 * Java uses both a compiler and an interpreter.
 * The compiler (javac) changes the source code into bytecode.
@@ -88,7 +88,7 @@ Readme file
 
 ![JDK Made](https://github.com/user-attachments/assets/d60ffd83-eaae-4fbe-8f49-9b3f0e4c87d9)
 
-#### Difference Between JVM, JRE, JDK
+#### ✨ Difference Between JVM, JRE, JDK
 
 | JVM | JRE | JDK |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ Readme file
 | Runs bytecode (interpreter + JIT compiler) | JVM + ready-made library classes (java.lang, java.util, etc.) | JRE + tools (javac, java, javadoc, jdb, jar) |
 | It is part of the JRE | People who only run Java programs | Programmers who write Java programs |
 
-### DataTypes in Java:
+### ✨ DataTypes in Java:
 
 ##### There are two types of DataTypes:
   1. Primitive Types
@@ -159,13 +159,13 @@ Readme file
 
 * All DataType together on above example...
 
-### Conditional Statements and Looping
+### 💫 Conditional Statements and Looping
 
-#### 1. Conditional Statements 
+#### ✨ Conditional Statements 
 
 ##### •  Many type of Conditional Statements in Java all are following...
 
-1. if Statement: 
+📌. if Statement: 
   * Executes a block of code only when a specified condition is true.
       
         - Syntax:
@@ -180,7 +180,7 @@ Readme file
           System.out.println("Eligible to vote.");
       }
 
-2. if-else Statement: 
+📌. if-else Statement: 
   * Executes one block of code if the condition is true, and an alternative block if it is false.
       
         - Syntax:
@@ -199,7 +199,7 @@ Readme file
             System.out.println("Odd");
         }
 
-3. if-elseif-else Statement: 
+📌. if-elseif-else Statement: 
   * Evaluates multiple conditions from top to bottom. As soon as a true condition is found, its block runs and the rest are skipped
       
         - Syntax:
@@ -222,7 +222,7 @@ Readme file
             System.out.println("Grade: C");
         }
 
-4. Nested if
+📌. Nested if
 * Places an if (or if-else) statement inside another if block to check dependent, multi-layered conditions.
 
         - Syntax:
@@ -245,7 +245,7 @@ Readme file
         }
 
 
-5. Ternary Operator (? :)
+📌. Ternary Operator (? :)
 * A shorthand one-line alternative for simple if-else assignments.
 
         - Syntax:
@@ -257,7 +257,7 @@ Readme file
         int a = 10, b = 20;
         int max = (a > b) ? a : b;
 
-6. switch Statement
+📌. switch Statement
 * Tests a single variable against multiple constant case values. Use break to prevent execution from "falling through" into the next case, and default as a fallback.
 
         - Syntax:
@@ -296,12 +296,12 @@ Readme file
 | **`switch`** | Comparing a single variable (integers, strings, enums) against fixed values. |
 | **Ternary (`? :`)** | Assigning a value quickly based on a single true/false check. |
 
-#### 1. Looping Statements 
+#### ✨ Looping Statements 
 
 ##### •  Many type of Looping Statements in Java all are following...
 
 
-1. The for Loop
+📌. The for Loop
 * Use a for loop when you know the exact number of times you want to iterate. It combines initialization, condition checking, and updating into a single line.
 
         - Syntax:
@@ -315,7 +315,7 @@ Readme file
             System.out.println("Count: " + i);
         }
 
-2. The Enhanced for Loop (for-each)
+📌. The Enhanced for Loop (for-each)
 * Use this loop to easily iterate through elements in an array or a collection (like an ArrayList) without managing an index variable.
 
         - Syntax:
@@ -330,7 +330,7 @@ Readme file
             System.out.println(fruit);
         }
 
-3. The while Loop
+📌. The while Loop
 * Use a while loop when you do not know the exact number of iterations beforehand and want the loop to run as long as a specific condition holds true. The condition is checked before the code runs.
 
         - Syntax:
@@ -346,7 +346,7 @@ Readme file
             i++;
         }
 
-4. The do-while Loop
+📌. The do-while Loop
 * Use a do-while loop when you want the code block to execute at least once, regardless of whether the condition is true or false. The condition is checked after the code runs.
 
         - Syntax:
@@ -369,7 +369,7 @@ Readme file
 | **`while`** | Iterations depend on a dynamic condition (may run 0 times). |
 | **`do-while`** | The code must run at least once (e.g., user input menus). |
 
-### Escape Sequences:
+### ✨ Escape Sequences:
 
 * special character literals that start with \
 
@@ -383,10 +383,10 @@ Readme file
 | `\b`                | Backspace         |
 | `\r`                | Carriage return   |
 
-### Operator in Java:
+### ✨ Operator in Java
 * Java operators are special symbols that perform operations on one, two, or three operands and return a result.
 
-1. Arithmetic operators
+📌. Arithmetic operators
 * Used for basic mathematical calculations.
 
 | **Operator** | **Meaning**          | **Example** | **Result** |
@@ -397,7 +397,7 @@ Readme file
 | `/`          | Division             | `a / b`     | `3`        |
 | `%`          | Modulus (remainder)  | `a % b`     | `1`        |
 
-2. Relational operators
+📌. Relational operators
 * The result is always true or false
 * Compare two values and always return a boolean (true or false).
 
@@ -410,7 +410,7 @@ Readme file
 | `>=`         | Greater than or equal to     | `a >= b`    | `true`     |
 | `<=`         | Less than or equal to        | `a <= b`    | `false`    |
 
-3. Logical operators
+📌. Logical operators
 * Join two or more conditions.
 * Used to combine multiple boolean expressions, typically in if statements and loops.
 
@@ -421,7 +421,7 @@ Readme file
 | `!`          | NOT: turns true into false and false into true | `!(a > 5)` | `false` |
 
 
-4. Assignment operators
+📌. Assignment operators
 * Used to assign values to variables, often combining an operation with assignment.
 
 | **Operator** | **Example** | **Same as**       |
@@ -433,7 +433,7 @@ Readme file
 | `/=`         | `a /= 5`    | `a = a / 5`       |
 | `%=`         | `a %= 5`    | `a = a % 5`       |
 
-5. Increment and decrement operators:
+📌. Increment and decrement operators:
 * ++ increases the value by 1, and -- decreases it by 1.
 * Pre-increment ( ++a ): first increase, then use the value.
 * Post-increment ( a++ ): first use the value, then increase.
@@ -446,7 +446,7 @@ Readme file
 
     🧠 Memory trick: ++a = "add first, then use" · a++ = "use first, then add".
 
-6. Bitwise Operators:
+📌. Bitwise Operators:
 * work on bits, 0 and 1. 
 * Here p = 5 (0101) and q = 3 (0011).
 
@@ -460,7 +460,7 @@ Readme file
 | `>>` | Right shift | `p >> 1` | `2` |
 | `>>>` | Unsigned right shift | `-8 >>> 28` | `15` |
 
-7. Conditional (ternary) Operator ? :
+📌. Conditional (ternary) Operator ? :
 * Syntax: variable = (condition) ? value1 : value2; 
 * If the condition is true, value1 is used; otherwise value2.
 * Example with Code:
@@ -468,18 +468,18 @@ Readme file
         int a = 10, b = 20;
         int max = (a > b) ? a : b; // max = 20
 
-8. Instanceof Operator:
+📌. Instanceof Operator:
 * checks whether an object belongs to a class.
 * Example with Code:
 
         String s = "Java";
         boolean r = s instanceof String; // true
 
-### Jump Statements
+### ✨ Jump Statements
 
 * Java provides three jump statements—break, continue, and return—to transfer control unconditionally to another part of a program
 
-1. break Statement
+📌. break Statement
 * The break statement stops the execution of the nearest enclosing loop or switch statement and moves control to the line right after it.
 
         for (int i = 0; i < 5; i++) {
@@ -498,7 +498,7 @@ Readme file
             }
         }
 
-2. continue Statement
+📌. continue Statement
 * The continue statement skips the remaining code in the current loop iteration and jumps directly to the next iteration's condition check.
 
         for (int i = 0; i < 5; i++) {
@@ -511,7 +511,7 @@ Readme file
 * (Note: Like break, you can also use a labeled continue to skip to the next iteration of an outer loop.)
 
 
-3. return Statement
+📌. return Statement
 * The return statement exits the entire method immediately and sends control (and an optional value) back to the caller.
 
         public static int add(int a, int b) {
