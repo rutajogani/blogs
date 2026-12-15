@@ -74,7 +74,7 @@ Readme file
 
 ![Compiler and Interpreter](https://github.com/user-attachments/assets/f431d40e-fae5-4118-a26b-45a00fa5d901)
 
-### JDK[Java Development Kit] & JRE[Java Runtime Environment]:
+### ✨ JDK[Java Development Kit] & JRE[Java Runtime Environment]:
 
 - JDK = JRE + development tools
 - JRE = JVM + library classes
@@ -166,9 +166,9 @@ Readme file
 
 #### ✨ Conditional Statements
 
-##### • Many type of Conditional Statements in Java all are following...
+  • Many type of Conditional Statements in Java all are following...
 
-📌. if Statement:
+##### 📌. if Statement:
 
 - Executes a block of code only when a specified condition is true.
 
@@ -184,7 +184,7 @@ Readme file
           System.out.println("Eligible to vote.");
       }
 
-📌. if-else Statement:
+##### 📌. if-else Statement:
 
 - Executes one block of code if the condition is true, and an alternative block if it is false.
 
@@ -204,7 +204,7 @@ Readme file
             System.out.println("Odd");
         }
 
-📌. if-elseif-else Statement:
+##### 📌. if-elseif-else Statement:
 
 - Evaluates multiple conditions from top to bottom. As soon as a true condition is found, its block runs and the rest are skipped
 
@@ -228,7 +228,7 @@ Readme file
             System.out.println("Grade: C");
         }
 
-📌. Nested if
+##### 📌. Nested if
 
 - Places an if (or if-else) statement inside another if block to check dependent, multi-layered conditions.
 
@@ -251,7 +251,7 @@ Readme file
             }
         }
 
-📌. Ternary Operator (? :)
+##### 📌. Ternary Operator (? :)
 
 - A shorthand one-line alternative for simple if-else assignments.
 
@@ -263,7 +263,7 @@ Readme file
         int a = 10, b = 20;
         int max = (a > b) ? a : b;
 
-📌. switch Statement
+##### 📌. switch Statement
 
 - Tests a single variable against multiple constant case values. Use break to prevent execution from "falling through" into the next case, and default as a fallback.
 
@@ -305,9 +305,9 @@ Readme file
 
 #### ✨ Looping Statements
 
-##### • Many type of Looping Statements in Java all are following...
+  • Many type of Looping Statements in Java all are following...
 
-📌. The for Loop
+##### 📌. The for Loop
 
 - Use a for loop when you know the exact number of times you want to iterate. It combines initialization, condition checking, and updating into a single line.
 
@@ -322,7 +322,7 @@ Readme file
             System.out.println("Count: " + i);
         }
 
-📌. The Enhanced for Loop (for-each)
+##### 📌. The Enhanced for Loop (for-each)
 
 - Use this loop to easily iterate through elements in an array or a collection (like an ArrayList) without managing an index variable.
 
@@ -338,7 +338,7 @@ Readme file
             System.out.println(fruit);
         }
 
-📌. The while Loop
+##### 📌. The while Loop
 
 - Use a while loop when you do not know the exact number of iterations beforehand and want the loop to run as long as a specific condition holds true. The condition is checked before the code runs.
 
@@ -355,7 +355,7 @@ Readme file
             i++;
         }
 
-📌. The do-while Loop
+##### 📌. The do-while Loop
 
 - Use a do-while loop when you want the code block to execute at least once, regardless of whether the condition is true or false. The condition is checked after the code runs.
 
@@ -393,11 +393,11 @@ Readme file
 | `\b`                | Backspace       |
 | `\r`                | Carriage return |
 
-### ✨ Operator in Java
+### 💫 Operator in Java
 
 - Java operators are special symbols that perform operations on one, two, or three operands and return a result.
 
-📌. Arithmetic operators
+##### 📌. Arithmetic operators
 
 - Used for basic mathematical calculations.
 
@@ -409,7 +409,7 @@ Readme file
 | `/`          | Division            | `a / b`     | `3`        |
 | `%`          | Modulus (remainder) | `a % b`     | `1`        |
 
-📌. Relational operators
+##### 📌. Relational operators
 
 - The result is always true or false
 - Compare two values and always return a boolean (true or false).
@@ -423,7 +423,7 @@ Readme file
 | `>=`         | Greater than or equal to | `a >= b`    | `true`     |
 | `<=`         | Less than or equal to    | `a <= b`    | `false`    |
 
-📌. Logical operators
+##### 📌. Logical operators
 
 - Join two or more conditions.
 - Used to combine multiple boolean expressions, typically in if statements and loops.
@@ -434,7 +434,7 @@ Readme file
 | `\|\|`       | OR: true if any one is true                    | `(a > 5 \|\| b > 5)` | `true`     |
 | `!`          | NOT: turns true into false and false into true | `!(a > 5)`           | `false`    |
 
-📌. Assignment operators
+##### 📌. Assignment operators
 
 - Used to assign values to variables, often combining an operation with assignment.
 
@@ -447,7 +447,7 @@ Readme file
 | `/=`         | `a /= 5`    | `a = a / 5`         |
 | `%=`         | `a %= 5`    | `a = a % 5`         |
 
-📌. Increment and decrement operators:
+##### 📌. Increment and decrement operators:
 
 - ++ increases the value by 1, and -- decreases it by 1.
 - Pre-increment ( ++a ): first increase, then use the value.
@@ -461,7 +461,7 @@ Readme file
 
   🧠 Memory trick: ++a = "add first, then use" · a++ = "use first, then add".
 
-📌. Bitwise Operators:
+##### 📌. Bitwise Operators:
 
 - work on bits, 0 and 1.
 - Here p = 5 (0101) and q = 3 (0011).
@@ -476,7 +476,7 @@ Readme file
 | `>>`         | Right shift              | `p >> 1`    | `2`        |
 | `>>>`        | Unsigned right shift     | `-8 >>> 28` | `15`       |
 
-📌. Conditional (ternary) Operator ? :
+##### 📌. Conditional (ternary) Operator ? :
 
 - Syntax: variable = (condition) ? value1 : value2;
 - If the condition is true, value1 is used; otherwise value2.
@@ -485,7 +485,7 @@ Readme file
         int a = 10, b = 20;
         int max = (a > b) ? a : b; // max = 20
 
-📌. Instanceof Operator:
+##### 📌. Instanceof Operator:
 
 - checks whether an object belongs to a class.
 - Example with Code:
@@ -493,11 +493,11 @@ Readme file
         String s = "Java";
         boolean r = s instanceof String; // true
 
-### ✨ Jump Statements
+### 💫 Jump Statements
 
 - Java provides three jump statements—break, continue, and return—to transfer control unconditionally to another part of a program
 
-📌. break Statement
+##### 📌. break Statement
 
 - The break statement stops the execution of the nearest enclosing loop or switch statement and moves control to the line right after it.
 
@@ -517,7 +517,7 @@ Readme file
             }
         }
 
-📌. continue Statement
+##### 📌. continue Statement
 
 - The continue statement skips the remaining code in the current loop iteration and jumps directly to the next iteration's condition check.
 
@@ -530,7 +530,7 @@ Readme file
 
 - (Note: Like break, you can also use a labeled continue to skip to the next iteration of an outer loop.)
 
-📌. return Statement
+##### 📌. return Statement
 
 - The return statement exits the entire method immediately and sends control (and an optional value) back to the caller.
 
